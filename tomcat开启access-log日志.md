@@ -1,5 +1,5 @@
 - 环境为内置tomcat：
-` //配置tomcatHostAcess日志
+``` //配置tomcatHostAcess日志
         Boolean accessLogEnabled = Boolean.parseBoolean(
                 accessLogConf.getProperty("tomcat.test.accesslog", "false"));
         //是否开启日志
@@ -20,5 +20,6 @@
             //设置日志是否每天根据时间创建新的日志文件
             alv.setRotatable(Boolean.parseBoolean(
                     accessLogConf.getProperty("tomcat.test.accesslog.rotatable", "true")));
-            host.getPipeline().addValve(alv);`
+            host.getPipeline().addValve(alv);
+```
 - [tomcat日志使用kayfa](https://www.cnblogs.com/dimmacro/p/5566480.html)
